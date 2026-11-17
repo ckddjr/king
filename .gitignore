@@ -1,0 +1,6 @@
+.playwright-cli/
+.playwright/
+profile/
+*.png
+!docs/*.png
+node_modules/
